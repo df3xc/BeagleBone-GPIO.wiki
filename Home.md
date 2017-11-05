@@ -26,7 +26,7 @@ cd dtb-rebuilder/
 
 cd src/arm
 
-Change MDIO and MDC as GPIO pins
+Change MDIO and MDC as GPIO pins from MUX_MODE0 to MUX_MODE7
 
 nano am335x-bone-common.dtsi
 ```c
