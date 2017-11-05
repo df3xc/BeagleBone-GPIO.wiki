@@ -30,6 +30,14 @@ Change MDIO and MDC as GPIO pins
 
 nano am335x-bone-common.dtsi
 
+davinci_mdio_default: davinci_mdio_default {
+            pinctrl-single,pins = <
+            /* MDIO */
+           AM33XX_IOPAD(0x948, PIN_INPUT_PULLUP | SLEWCTRL_FAST | MUX_MODE7)    /* mdio_data.mdio_data */
+           AM33XX_IOPAD(0x94c, PIN_OUTPUT_PULLUP | MUX_MODE7)                   /* mdio_clk.mdio_clk */
+           >;
+        };
+
 
 # After changing a DTS / DTSI file
 
