@@ -40,7 +40,7 @@ nano am335x-bone-common.dtsi
  make install
 
 
-# Apply anf verify changes
+# Apply and verify changes
 
 Reboot
 
