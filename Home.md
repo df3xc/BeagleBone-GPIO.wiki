@@ -32,8 +32,11 @@ nano am335x-bone-common.dtsi
 # After changing a DTS / DTSI file
 
  make clean
+
  make all
+
  make install
+
 
 
 # Apply anf verify changes
