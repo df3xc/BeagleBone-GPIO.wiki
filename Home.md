@@ -21,7 +21,7 @@ git clone https://github.com/RobertCNelson/dtb-rebuilder.git
 cd dtb-rebuilder/
 ./dtc-overlay.sh
 
-**Change a DTS source file**
+# Change a DTS source file
 
 cd src/arm
 Change MDIO and MDC as GPIO pins
@@ -29,14 +29,14 @@ Change MDIO and MDC as GPIO pins
 nano am335x-bone-common.dtsi
 
 
-**After changing a DTS / DTSI file:**
+# After changing a DTS / DTSI file
 
  make clean
  make all
  make install
 
 
-**Apply anf verify changes**
+# Apply anf verify changes
 
 Reboot
 export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
