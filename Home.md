@@ -19,11 +19,13 @@ cd /home/debian
 git clone https://github.com/RobertCNelson/dtb-rebuilder.git
 
 cd dtb-rebuilder/
+
 ./dtc-overlay.sh
 
 # Change a DTS source file
 
 cd src/arm
+
 Change MDIO and MDC as GPIO pins
 
 nano am335x-bone-common.dtsi
