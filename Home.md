@@ -38,12 +38,14 @@ nano am335x-bone-common.dtsi
  make install
 
 
-
 # Apply anf verify changes
 
 Reboot
+
 export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
+
 cat $PINS | grep 94
+
 
 
 
