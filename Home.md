@@ -29,7 +29,7 @@ cd src/arm
 Change MDIO and MDC as GPIO pins
 
 nano am335x-bone-common.dtsi
-
+```c
 davinci_mdio_default: davinci_mdio_default {
             pinctrl-single,pins = <
             /* MDIO */
@@ -37,7 +37,7 @@ davinci_mdio_default: davinci_mdio_default {
            AM33XX_IOPAD(0x94c, PIN_OUTPUT_PULLUP | MUX_MODE7)                   /* mdio_clk.mdio_clk */
            >;
         };
-
+```
 
 # After changing a DTS / DTSI file
 
