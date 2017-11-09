@@ -5,6 +5,7 @@ I am using BeagleBone Black and Kernel 4.4.30-ti-r64
 If bit 0..2 in the pin mux setting are already set, you can use the pin as GPIO pin directly.
 
 How to check :  
+
     export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
     cat $PINS
 
