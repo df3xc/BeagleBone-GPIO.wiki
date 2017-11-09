@@ -9,9 +9,9 @@ export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
 
 cat $PINS
 
-cat $PINS| grep 948
+cat $PINS | grep 948
 
-cat $PINS| grep 94C
+cat $PINS | grep 94C
 
 If bit 0..2 in the pin mux setting is different you need to change the device tree.
 
