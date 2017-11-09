@@ -20,12 +20,10 @@ Finally this worked for me to set MDC and MDIO pins as GPIO pins:
 
 # Install DTB-REBUILDER
 
-cd /home/debian
-git clone https://github.com/RobertCNelson/dtb-rebuilder.git
-
-cd dtb-rebuilder/
-
-./dtc-overlay.sh
+    cd /home/debian
+    git clone https://github.com/RobertCNelson/dtb-rebuilder.git
+    cd dtb-rebuilder/
+    ./dtc-overlay.sh
 
 # Change a DTS source file
 
@@ -46,12 +44,9 @@ davinci_mdio_default: davinci_mdio_default {
 
 # After changing a DTS / DTSI file
 
- make clean
-
- make all
-
- make install
-
+     make clean
+     make all
+     make install
 
 # Apply and verify changes
 
