@@ -7,10 +7,9 @@ If bit 0..2 in the pin mux setting are already set, you can use the pin directly
 How to check :  
 export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
 
-cat /sys/kernel/debug/pinctrl/44e10800.pinmux/pins
-
-cat /sys/kernel/debug/pinctrl/44e10800.pinmux/pins | grep 948
-cat /sys/kernel/debug/pinctrl/44e10800.pinmux/pins | grep 94C
+cat $PINS
+cat $PINS| grep 948
+cat $PINS| grep 94C
 
 If bit 0..2 in the pin mux setting is different you need to change the device tree.
 
