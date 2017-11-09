@@ -8,9 +8,7 @@ How to check :
 
     export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
     cat $PINS
-
     cat $PINS | grep 948
-
     cat $PINS | grep 94C
 
 If bit 0..2 in the pin mux setting is different you need to change the device tree.
@@ -59,9 +57,8 @@ davinci_mdio_default: davinci_mdio_default {
 
 Reboot
 
-export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
-
-cat $PINS | grep 94
+    export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
+    cat $PINS | grep 94
 
 
 
